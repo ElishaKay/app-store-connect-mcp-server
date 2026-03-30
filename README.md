@@ -33,6 +33,10 @@ This server transforms complex App Store Connect operations into simple conversa
 </a>
 [![MseeP.ai Security Assessment Badge](https://mseep.net/pr/joshuarileydev-app-store-connect-mcp-server-badge.png)](https://mseep.ai/app/joshuarileydev-app-store-connect-mcp-server)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/joshuarileydev-app-store-connect-mcp-server).
+
 ## Features
 
 - **App Management**
